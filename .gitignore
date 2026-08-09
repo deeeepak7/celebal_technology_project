@@ -1,0 +1,29 @@
+# Environment
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Dataset
+data/
+*.csv
+*.parquet
+
+# Generated outputs
+outputs/*.parquet
+
+# Jupyter
+.ipynb_checkpoints/
+
+models/
+demo_dashboard_sample_data.html
+# Raw datasets
+data/
+
+# Generated outputs
+outputs/*.parquet
